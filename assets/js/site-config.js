@@ -47,10 +47,10 @@ window.STRATA_SITE = {
     },
     {
       "shortName": "Beyond Parallel Rollouts",
-      "title": "VLA 强化学习 · 多机分布式采集 · 经验分配",
+      "title": "VLA 后训练 · 多机经验分配 · 分布式强化学习",
       "paper": "Beyond Parallel Rollouts: Improving VLA RL through Experience Scaling and Allocation",
       "meta": "Robotics: Science and Systems (RSS) · 在审",
-      "description": "按视觉条件、物体位置和任务阶段分配多台机器人的采集时间，汇集真机交互经验，提升共享 VLA 策略的长程操作成功率。",
+      "description": "面向长程机器人操作，提出分布式 VLA 后训练框架，通过跨场景、跨阶段分配多机采集时间，提升完整任务成功率。",
       "cover": "images/IMG/beyond-parallel-rollouts.webp",
       "video": ""
     },

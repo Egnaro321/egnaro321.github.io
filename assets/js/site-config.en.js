@@ -36,10 +36,10 @@ window.STRATA_SITE = {
     },
     {
       "shortName": "Beyond Parallel Rollouts",
-      "title": "VLA Reinforcement Learning · Distributed Robot Experience · Experience Allocation",
+      "title": "VLA Post-Training · Multi-Robot Experience Allocation · Distributed Reinforcement Learning",
       "paper": "Beyond Parallel Rollouts: Improving VLA RL through Experience Scaling and Allocation",
       "meta": "Robotics: Science and Systems (RSS) · Under Review",
-      "description": "We allocate robot time across visual conditions, object positions, and task stages, then use the pooled experience to improve a shared VLA policy’s success on long-horizon tasks.",
+      "description": "For long-horizon manipulation, we introduce a distributed VLA post-training framework that allocates robot time across environments and task stages to improve full-task success.",
       "cover": "images/IMG/beyond-parallel-rollouts.webp",
       "video": ""
     },
