@@ -35,6 +35,15 @@ window.STRATA_SITE = {
       "video": "videos/CoordVLA.mp4"
     },
     {
+      "shortName": "Beyond Parallel Rollouts",
+      "title": "VLA Reinforcement Learning · Distributed Robot Experience · Experience Allocation",
+      "paper": "Beyond Parallel Rollouts: Improving VLA RL through Experience Scaling and Allocation",
+      "meta": "Robotics: Science and Systems (RSS) · Under Review",
+      "description": "We allocate robot time across visual conditions, object positions, and task stages, then use the pooled experience to improve a shared VLA policy’s success on long-horizon tasks.",
+      "cover": "images/IMG/beyond-parallel-rollouts.webp",
+      "video": ""
+    },
+    {
       "shortName": "CoReTac",
       "title": "Tactile Manipulation · World-Action Models · Predictive Regulation",
       "paper": "CoReTac: Diffusion-Referenced Predictive Tactile Regulation for Precision Contact-Rich Manipulation",

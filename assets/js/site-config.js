@@ -46,6 +46,15 @@ window.STRATA_SITE = {
       "video": "videos/CoordVLA.mp4"
     },
     {
+      "shortName": "Beyond Parallel Rollouts",
+      "title": "VLA 强化学习 · 多机分布式采集 · 经验分配",
+      "paper": "Beyond Parallel Rollouts: Improving VLA RL through Experience Scaling and Allocation",
+      "meta": "Robotics: Science and Systems (RSS) · 在审",
+      "description": "按视觉条件、物体位置和任务阶段分配多台机器人的采集时间，汇集真机交互经验，提升共享 VLA 策略的长程操作成功率。",
+      "cover": "images/IMG/beyond-parallel-rollouts.webp",
+      "video": ""
+    },
+    {
       "shortName": "CoReTac",
       "title": "触觉精细操作 · 世界动作模型 · 预测式调节",
       "paper": "CoReTac: Diffusion-Referenced Predictive Tactile Regulation for Precision Contact-Rich Manipulation",
