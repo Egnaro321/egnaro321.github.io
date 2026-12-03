@@ -27,6 +27,7 @@ window.STRATA_SITE = {
     "platforms": [
       "UR5",
       "Franka",
+      "智元精灵 G2（多机并行）",
       "逐际 TRON2",
       "宇树 G1",
       "灵巧手 RH56DFX",

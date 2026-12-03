@@ -16,6 +16,7 @@ window.STRATA_SITE = {
     "platforms": [
       "UR5",
       "Franka",
+      "AGIBOT G2 Fleet",
       "LimX TRON2",
       "Unitree G1",
       "RH56DFX Dexterous Hand",
