@@ -42,7 +42,7 @@ window.STRATA_SITE = {
       "meta": "Robotics: Science and Systems (RSS) · Under Review",
       "description": "For long-horizon manipulation, we introduce a distributed VLA post-training framework that allocates robot time across environments and task stages to improve full-task success.",
       "cover": "images/IMG/beyond-parallel-rollouts.webp",
-      "video": ""
+      "video": "videos/Beyond-Parallel-Rollouts.mp4"
     },
     {
       "shortName": "CoReTac",

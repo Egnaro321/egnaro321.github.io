@@ -53,7 +53,7 @@ window.STRATA_SITE = {
       "meta": "Robotics: Science and Systems (RSS) · 在审",
       "description": "面向长程机器人操作，提出分布式 VLA 后训练框架，通过跨场景、跨阶段分配多机采集时间，提升完整任务成功率。",
       "cover": "images/IMG/beyond-parallel-rollouts.webp",
-      "video": ""
+      "video": "videos/Beyond-Parallel-Rollouts.mp4"
     },
     {
       "shortName": "CoReTac",
