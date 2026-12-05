@@ -28,7 +28,7 @@ window.STRATA_SITE = {
   "works": [
     {
       "shortName": "CoordVLA",
-      "title": "Bimanual Coordination · VLA · Constraint-Guided Actions",
+      "title": "Bimanual VLA · Manifold-Constrained Action Generation · Contact Compliance Regulation",
       "paper": "CoordVLA: Constraint-Guided Adaptation of Vision-Language-Action Models for Contact-Rich Manipulation",
       "meta": "Conference on Robot Learning (CoRL)· Accepted",
       "description": "A bimanual VLA framework uses mode-aware action experts to generate geometrically consistent coordinated motions, while jointly regulating inter-arm differential forces and contact compliance.",

@@ -39,7 +39,7 @@ window.STRATA_SITE = {
   "works": [
     {
       "shortName": "CoordVLA",
-      "title": "双臂协同 · VLA · 约束动作生成",
+      "title": "双臂协同 VLA · 流形约束动作生成 · 接触柔顺调节",
       "paper": "CoordVLA: Constraint-Guided Adaptation of Vision-Language-Action Models for Contact-Rich Manipulation",
       "meta": "Conference on Robot Learning (CoRL)· 已录用",
       "description": "基于 VLA 构建双臂协同框架，通过模式感知的约束动作专家生成几何一致的协同动作，并联合调节臂间差动力与接触柔顺性。",
