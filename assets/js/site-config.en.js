@@ -30,7 +30,7 @@ window.STRATA_SITE = {
       "shortName": "CoordVLA",
       "title": "Bimanual VLA · Manifold-Constrained Action Generation · Contact Compliance Regulation",
       "paper": "CoordVLA: Constraint-Guided Adaptation of Vision-Language-Action Models for Contact-Rich Manipulation",
-      "meta": "Conference on Robot Learning (CoRL)· Accepted",
+      "meta": "Conference on Robot Learning (CoRL)· Published",
       "description": "A bimanual VLA framework uses mode-aware action experts to generate geometrically consistent coordinated motions, while jointly regulating inter-arm differential forces and contact compliance.",
       "cover": "images/IMG/CoordVLA.png",
       "video": "videos/CoordVLA.mp4"
@@ -48,7 +48,7 @@ window.STRATA_SITE = {
       "shortName": "CoReTac",
       "title": "Tactile Manipulation · World-Action Models · Predictive Regulation",
       "paper": "CoReTac: Diffusion-Referenced Predictive Tactile Regulation for Precision Contact-Rich Manipulation",
-      "meta": "IEEE Robotics and Automation Letters (RA-L)· Accepted",
+      "meta": "IEEE Robotics and Automation Letters (RA-L)· Published",
       "description": "Uses a world–action model to provide action references, combining tactile prediction, evaluation of candidate action outcomes, and feedback regulation for precise, contact-rich manipulation.",
       "cover": "images/IMG/CoreTac.png",
       "video": "videos/CoReTac.mp4"
@@ -57,7 +57,7 @@ window.STRATA_SITE = {
       "shortName": "InteractVLA",
       "title": "Compliant Manipulation · Multiple Categories · Interaction Learning",
       "paper": "InteractVLA: Learning Physically Grounded Vision-Language-Action Policies for Contact-Rich Manipulation",
-      "meta": "IEEE International Conference on Robotics and Automation (ICRA)· Accepted",
+      "meta": "IEEE International Conference on Robotics and Automation (ICRA)· Published",
       "description": "Decouples VLA planning from physical interaction control, combining contact-triggered adaptation with interaction learning to regulate compliance in contact-rich manipulation.",
       "cover": "images/IMG/InteractVLA.png",
       "video": "videos/InteractVLA.mp4"
@@ -66,7 +66,7 @@ window.STRATA_SITE = {
       "shortName": "DLOs-Manip",
       "title": "Deformable Linear Objects · Slip Regulation · Residual RL",
       "paper": "Dual-Arm Motion-Slip Boundary Modulation for Stiff Cable Insertion via Residual Reinforcement Learning",
-      "meta": "IEEE Transactions on Automation Science and Engineering (T-ASE)· Accepted",
+      "meta": "IEEE Transactions on Automation Science and Engineering (T-ASE)· Published",
       "description": "Combines bimanual coordination, slip regulation, and residual reinforcement learning for stable manipulation of deformable linear objects, with a focus on stiff cable insertion.",
       "cover": "images/IMG/DLOs-Manip.png",
       "video": "videos/DLOs-Manip.mp4"
@@ -75,7 +75,7 @@ window.STRATA_SITE = {
       "shortName": "DreamManip",
       "title": "Long-Horizon Manipulation · Visual Planning · Video Foundation Models",
       "paper": "DreamManip: Holistic Visual Planning for Long-Horizon Robotic Manipulation via Video Foundation Models",
-      "meta": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) 2026· Accepted",
+      "meta": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) 2026· Published",
       "description": "Predicts task keyframes using video foundation models to construct temporally coherent sequences of visual goals. Holistic visual planning guides multi-stage robotic manipulation and long-horizon task execution.",
       "cover": "images/IMG/DreamManip.png",
       "video": "videos/dream.mp4"
