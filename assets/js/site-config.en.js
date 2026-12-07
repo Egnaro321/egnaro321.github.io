@@ -91,8 +91,8 @@ window.STRATA_SITE = {
     },
     {
       "shortName": "HandoffWM",
-      "title": "World Models · Skill Chaining · Long-Horizon Precision Manipulation",
-      "paper": "HandoffWM: Contact-Grounded World Modeling for Skill Chaining in Long-Horizon Precision Manipulation",
+      "title": "Skill Handoffs · Predictive Action Refinement · Long-Horizon Precision Manipulation",
+      "paper": "Predictive Action Refinement for Skill Handoffs in Long-Horizon Precision Manipulation",
       "meta": "AAAI Conference on Artificial Intelligence (AAAI)· Under Review",
       "description": "Builds contact-grounded world models to predict skill outcomes and assess transition feasibility, supporting skill-chain planning and continuous execution in long-horizon precision manipulation.",
       "cover": "images/IMG/HandoffWM.png",

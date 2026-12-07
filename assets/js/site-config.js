@@ -102,8 +102,8 @@ window.STRATA_SITE = {
     },
     {
       "shortName": "HandoffWM",
-      "title": "世界模型 · 技能衔接 · 长程精细操作",
-      "paper": "HandoffWM: Contact-Grounded World Modeling for Skill Chaining in Long-Horizon Precision Manipulation",
+      "title": "技能衔接 · 预测式动作修正 · 长程精细操作",
+      "paper": "Predictive Action Refinement for Skill Handoffs in Long-Horizon Precision Manipulation",
       "meta": "AAAI Conference on Artificial Intelligence (AAAI)· 在审",
       "description": "基于接触信息构建世界模型，预测技能执行后果并评估衔接可行性，支撑长视距精细操作中的技能链规划与连续执行。",
       "cover": "images/IMG/HandoffWM.png",
