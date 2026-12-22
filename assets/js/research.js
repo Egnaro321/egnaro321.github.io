@@ -200,12 +200,13 @@
   const zoomLabel = tr('查看大图', 'View cover');
   // Standalone bilingual project with a dedicated page and a full-size cover.
   const wam = {
+    shortName: "AsymWAM",
     paper: "How Should World Action Models Learn from Failure?",
     title: tr("WAM 后训练 · 失败恢复 · 非对称学习", "WAM Post-Training · Failure Recovery · Asymmetric Learning"),
-    meta: tr("在研", "Research in progress"),
+    meta: "International Conference on Machine Learning (ICML) · " + tr("在审", "Under Review"),
     description: tr(
-      "世界模型可以从失败轨迹中学习预测动作后果，策略却需要避免重复错误动作。我们研究如何通过梯度投影与样本权重退火，让机器人学会在失误后恢复操作。",
-      "How can a world action model learn what went wrong without repeating the mistake? We study how gradient projection and sample weight annealing can help robots recover from failed attempts."
+      "通过梯度投影与样本权重退火实现非对称后训练，使世界模型从失败轨迹中学习预测动作后果，同时提升策略的错误规避与自主恢复能力。",
+      "AsymWAM combines gradient projection and sample weight annealing for asymmetric post-training. The world model learns to predict action outcomes from failed trajectories, while the policy learns to avoid errors and recover autonomously."
     ),
     cover: "images/IMG/wam-failure.webp",
     project: tr("wam-failure/", "wam-failure/index-en.html")
@@ -255,21 +256,17 @@
       heading.append(action);
     }
     body.append(heading);
-    if (work.meta || work.project) {
-      const meta = work.meta ? citation(work.meta) : element('p', 'work-meta');
-      if (work.project) {
-        const link = element('a', 'project-link', tr('项目主页', 'Project page'));
-        link.href = work.project;
-        const arrow = element('span', '', ' →');
-        arrow.setAttribute('aria-hidden', 'true');
-        link.append(arrow);
-        meta.append(link);
-      }
-      body.append(meta);
-    }
+    if (work.meta) body.append(citation(work.meta));
     if (work.paper && work.paper !== name) {
       const title = work.paper.startsWith(name + ':') ? work.paper.slice(name.length + 1).trim() : work.paper;
-      const line = element('p', 'paper-name', title);
+      const line = element('p', 'paper-name');
+      if (work.project) {
+        const link = element('a', 'project-link', title);
+        link.href = work.project;
+        line.append(link);
+      } else {
+        line.textContent = title;
+      }
       line.lang = 'en';
       body.append(line);
     }

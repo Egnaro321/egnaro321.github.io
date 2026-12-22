@@ -291,12 +291,7 @@ h1:lang(en) { letter-spacing: -.04em; }
 [data-view="list"] .work-heading h3 { font-size: 1.27rem; }
 [data-view="list"] .paper-name { margin-top: 7px; }
 [data-view="list"] .work-description, [data-view="list"] .work-tags { display: none; }
-.has-project .work-heading { align-items: flex-start; }
-.has-project .work-heading h3 { align-self: center; }
-.has-project .work-meta { flex-wrap: wrap; gap: 4px 15px; }
-.project-link { font-weight: 650; color: var(--teal); padding: 3px 0; }
 .project-link:hover, .has-project h3 a:hover { text-decoration: underline; text-underline-offset: .2em; }
-[data-view="list"] .has-project .work-tags { display: flex; padding-top: 8px; }
 #work-grid[data-view="list"] { gap: 14px; grid-template-columns: minmax(0, 1fr); }
 @media (min-width: 901px) {
   [data-view="gallery"] .work-item:last-child:nth-child(odd) {
