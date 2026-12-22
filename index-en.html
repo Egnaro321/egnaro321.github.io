@@ -12,7 +12,7 @@
     <meta name="robots" content="noindex, nofollow" />
     <meta name="description" content="Yusi Fan, PhD student at Harbin Institute of Technology. Research in robot learning, physical interaction, and real-world robotics." />
     <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
-    <link rel="stylesheet" href="assets/css/research.css?v=103e1404" />
+    <link rel="stylesheet" href="assets/css/research.css?v=d1de7adc" />
     <link rel="alternate" hreflang="zh-CN" href="index.html" />
     <link rel="alternate" hreflang="en" href="index-en.html" />
   </head>
@@ -33,9 +33,9 @@
         </a>
         <nav class="profile-nav" aria-label="Page navigation">
           <a href="#one" aria-current="location">About</a>
+          <a id="background-nav" href="#background">Platforms</a>
           <a href="#two">Research</a>
           <a id="publication-nav" href="#three" hidden>Other Publications</a>
-          <a id="background-nav" href="#background">Platforms</a>
         </nav>
         <nav class="language-switch" aria-label="Language">
           <a href="./index.html" lang="zh-CN" hreflang="zh-CN">
@@ -80,17 +80,23 @@
           <h2>Research Interests</h2>
           <ul id="research-list"></ul>
         </div>
+        <section id="background" aria-label="Platforms" hidden>
+          <div id="platform-block" hidden>
+            <h2>Robotic Platforms</h2>
+            <ul id="platform-list"></ul>
+          </div>
+        </section>
       </section>
       <section id="two" class="research" aria-labelledby="works-title">
         <div class="wrap">
           <div class="section-heading">
             <h2 id="works-title">Selected Research &amp; Videos</h2>
             <div class="views" role="group" aria-label="View mode" hidden>
-              <button type="button" data-view="gallery" aria-pressed="true" aria-controls="work-grid" aria-label="Gallery">
+              <button type="button" data-view="gallery" aria-pressed="false" aria-controls="work-grid" aria-label="Gallery">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
                 <span>Gallery</span>
               </button>
-              <button type="button" data-view="list" aria-pressed="false" aria-controls="work-grid" aria-label="List">
+              <button type="button" data-view="list" aria-pressed="true" aria-controls="work-grid" aria-label="List">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5h13M8 12h13M8 19h13M3 5h.3M3 12h.3M3 19h.3"/></svg>
                 <span>List</span>
               </button>
@@ -98,18 +104,12 @@
           </div>
           <p id="works-intro" hidden></p>
           <p id="config-error" role="alert">The research content could not be loaded. Please refresh the page and try again.</p>
-          <div id="work-grid" data-view="gallery"></div>
+          <div id="work-grid" data-view="list"></div>
         </div>
       </section>
       <section id="three" class="wrap" aria-labelledby="publication-title" hidden>
         <h2 id="publication-title">Other Publications</h2>
         <ul id="publication-list"></ul>
-      </section>
-      <section id="background" class="wrap" aria-label="Platforms" hidden>
-        <div id="platform-block" hidden>
-          <h2>Robotic Platforms</h2>
-          <ul id="platform-list"></ul>
-        </div>
       </section>
       <noscript><p class="wrap">Please enable JavaScript to view the research projects and videos.</p></noscript>
     </main>
@@ -144,6 +144,6 @@
       </div>
     </dialog>
     <script src="assets/js/site-config.en.js?v=a7d0c8d8"></script>
-    <script src="assets/js/research.js?v=103e1404"></script>
+    <script src="assets/js/research.js?v=d1de7adc"></script>
   </body>
 </html>

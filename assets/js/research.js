@@ -252,16 +252,22 @@
     buttons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.view === view)));
   }
   views.hidden = false;
-  buttons.forEach(button => button.addEventListener('click', () => {
-    setView(button.dataset.view);
-    // Keep the layout choice when switching languages, without a persistent cookie.
-    try { sessionStorage.setItem('researchView', grid.dataset.view); } catch { /* Local preview. */ }
-  }));
-  try {
-    if (sessionStorage.getItem('researchView') === 'list') setView('list');
-  } catch { /* Private browsing may block storage. */ }
+  buttons.forEach(button => button.addEventListener('click', () => setView(button.dataset.view)));
 
+  // Fresh visits and reloads always start in list mode. Carry a manual
+  // gallery selection across the language switch only, then discard it.
   const language = document.querySelector('.language-switch a');
+  const switchKey = 'galleryForLanguageSwitch';
+  try {
+    const nextLanguage = sessionStorage.getItem(switchKey);
+    sessionStorage.removeItem(switchKey);
+    if (nextLanguage === document.documentElement.lang) setView('gallery');
+  } catch { /* Storage is optional. */ }
+  language.addEventListener('click', event => {
+    if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    if (grid.dataset.view !== 'gallery') return;
+    try { sessionStorage.setItem(switchKey, language.hreflang); } catch { /* Local preview. */ }
+  });
   language.hash = window.location.hash;
   const links = [...document.querySelectorAll('.profile-nav a:not([hidden])')];
   const sections = links.map(link => document.querySelector(link.hash));

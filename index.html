@@ -12,7 +12,7 @@
     <meta name="robots" content="noindex, nofollow" />
     <meta name="description" content="范雨思，哈尔滨工业大学博士研究生。机器人学习、物理交互与真机研究作品。" />
     <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
-    <link rel="stylesheet" href="assets/css/research.css?v=103e1404" />
+    <link rel="stylesheet" href="assets/css/research.css?v=d1de7adc" />
     <link rel="alternate" hreflang="zh-CN" href="index.html" />
     <link rel="alternate" hreflang="en" href="index-en.html" />
   </head>
@@ -33,9 +33,9 @@
         </a>
         <nav class="profile-nav" aria-label="页面导航">
           <a href="#one" aria-current="location">个人简介</a>
+          <a id="background-nav" href="#background">实验平台</a>
           <a href="#two">研究成果</a>
           <a id="publication-nav" href="#three" hidden>其他论文</a>
-          <a id="background-nav" href="#background">实验平台</a>
         </nav>
         <nav class="language-switch" aria-label="语言选择">
           <a href="./index-en.html" lang="en" hreflang="en">
@@ -80,17 +80,23 @@
           <h2>研究方向</h2>
           <ul id="research-list"></ul>
         </div>
+        <section id="background" aria-label="实验平台" hidden>
+          <div id="platform-block" hidden>
+            <h2>实验平台</h2>
+            <ul id="platform-list"></ul>
+          </div>
+        </section>
       </section>
       <section id="two" class="research" aria-labelledby="works-title">
         <div class="wrap">
           <div class="section-heading">
             <h2 id="works-title">代表性研究与视频展示</h2>
             <div class="views" role="group" aria-label="展示方式" hidden>
-              <button type="button" data-view="gallery" aria-pressed="true" aria-controls="work-grid" aria-label="图文">
+              <button type="button" data-view="gallery" aria-pressed="false" aria-controls="work-grid" aria-label="图文">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
                 <span>图文</span>
               </button>
-              <button type="button" data-view="list" aria-pressed="false" aria-controls="work-grid" aria-label="列表">
+              <button type="button" data-view="list" aria-pressed="true" aria-controls="work-grid" aria-label="列表">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5h13M8 12h13M8 19h13M3 5h.3M3 12h.3M3 19h.3"/></svg>
                 <span>列表</span>
               </button>
@@ -98,18 +104,12 @@
           </div>
           <p id="works-intro" hidden></p>
           <p id="config-error" role="alert">研究内容加载失败，请刷新页面重试。</p>
-          <div id="work-grid" data-view="gallery"></div>
+          <div id="work-grid" data-view="list"></div>
         </div>
       </section>
       <section id="three" class="wrap" aria-labelledby="publication-title" hidden>
         <h2 id="publication-title">其他论文</h2>
         <ul id="publication-list"></ul>
-      </section>
-      <section id="background" class="wrap" aria-label="实验平台" hidden>
-        <div id="platform-block" hidden>
-          <h2>实验平台</h2>
-          <ul id="platform-list"></ul>
-        </div>
       </section>
       <noscript><p class="wrap">请启用浏览器 JavaScript，以显示研究内容与视频作品。</p></noscript>
     </main>
@@ -144,6 +144,6 @@
       </div>
     </dialog>
     <script src="assets/js/site-config.js?v=a7d0c8d8"></script>
-    <script src="assets/js/research.js?v=103e1404"></script>
+    <script src="assets/js/research.js?v=d1de7adc"></script>
   </body>
 </html>
