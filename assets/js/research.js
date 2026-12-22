@@ -74,8 +74,7 @@
 
   populateList('research-list', profile.research);
   populateList('platform-list', profile.platforms);
-  byId('background').hidden = byId('background-nav').hidden =
-    byId('research-block').hidden && byId('platform-block').hidden;
+  byId('background').hidden = byId('background-nav').hidden = byId('platform-block').hidden;
   if (site.publications && site.publications.length) {
     byId('three').hidden = byId('publication-nav').hidden = false;
     site.publications.forEach(paper => {
