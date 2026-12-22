@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>How Should World Action Models Learn from Failure?</title>
+    <meta name="description" content="We study how world action models can learn the consequences of a failed action while training the policy to avoid repeating it and to recover." />
+    <meta property="og:title" content="How Should World Action Models Learn from Failure?" />
+    <meta property="og:type" content="website" />
+    <meta property="og:description" content="We study how world action models can learn the consequences of a failed action while training the policy to avoid repeating it and to recover." />
+    <meta property="og:image" content="https://egnaro321.github.io/images/IMG/wam-failure.webp" />
+    <meta property="og:image:alt" content="Gradient projection and sample weighting in a shared WAM, alongside Genie G2 renders of a direct grasp and a grasp after realignment." />
+    <meta property="og:url" content="https://egnaro321.github.io/wam-failure/index-en.html" />
+    <link rel="alternate" hreflang="zh-CN" href="index.html" />
+    <link rel="alternate" hreflang="en" href="index-en.html" />
+    <link rel="icon" type="image/svg+xml" href="../images/favicon.svg" />
+    <link rel="stylesheet" href="../assets/css/research.css?v=bc63cfe3a7" />
+    <link rel="stylesheet" href="project.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header id="header">
+      <div class="wrap masthead">
+        <a class="brand" href="../index-en.html" aria-label="Yusi Fan">
+          <svg width="38" height="38" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 35h21m-17 0 2-5h10l2 5M10 30l7-10-5-9 5-3 7 12-8 10" />
+            <path d="M15 6h14l3 6H18" />
+            <path d="M31 12v4m-3 6-1-4 4-2 4 2-1 4" stroke="var(--teal)" stroke-width="2.5" />
+            <circle cx="14" cy="9" r="4.5" fill="white" />
+            <circle cx="21" cy="20" r="4" fill="white" />
+            <path d="M29 26h4" stroke="var(--teal)" />
+          </svg>
+          <span>Yusi Fan</span>
+        </a>
+        <a class="back" href="../index-en.html#two"><span aria-hidden="true">←</span> Research</a>
+        <nav class="language-switch" aria-label="Language">
+          <a href="./index.html" lang="zh-CN" hreflang="zh-CN">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.3" ry="9.5"/><path d="M2.5 12h19"/></svg>
+            中文
+          </a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <div class="wrap hero">
+        <div>
+          <p class="status">Research in progress</p>
+          <h1 lang="en">How Should <br />World Action Models <span>Learn from Failure?</span></h1>
+          <ul class="work-tags" aria-label="Topics">
+            <li>WAM Post-Training</li>
+            <li>Failure Recovery</li>
+            <li>Asymmetric Learning</li>
+          </ul>
+          <p class="intro">A gripper closes too early and knocks a block out of place. A world action model (WAM) can use this mistake to predict where the block will move. How can the policy also learn when to close the gripper and how to grasp the displaced block?</p>
+        </div>
+        <figure>
+          <a href="../images/IMG/wam-failure.webp" target="_blank" rel="noopener">
+            <img src="../images/IMG/wam-failure.webp" alt="Gradient projection and sample weighting in a shared WAM, alongside Genie G2 renders of a direct grasp and a grasp after realignment." width="1600" height="900" />
+          </a>
+          <figcaption>
+            <span>Method illustration · Genie G2 render</span>
+            <a class="figure-link" href="../images/IMG/wam-failure.webp" target="_blank" rel="noopener">Full image ↗</a>
+          </figcaption>
+        </figure>
+      </div>
+      <section class="method" aria-labelledby="method-title">
+        <div class="wrap">
+          <h2 id="method-title">Post-training on failed attempts</h2>
+          <ol class="steps">
+            <li>
+              <h3><span aria-hidden="true">01</span>Asymmetric learning</h3>
+              <p>The world model learns to predict the consequences of failed actions. The policy learns to avoid those actions and to recover by imitating successful corrections.</p>
+            </li>
+            <li>
+              <h3><span aria-hidden="true">02</span>Gradient projection</h3>
+              <p>Video prediction and action learning share parameters. When their gradients conflict, we preserve the action gradient and reduce the component of the video gradient that opposes it.</p>
+            </li>
+            <li>
+              <h3><span aria-hidden="true">03</span>Weight annealing</h3>
+              <p>As training progresses, we give positive examples more weight and negative examples less weight in the policy objective. The world model still learns rare transitions from failed attempts.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+    </main>
+    <footer id="footer">
+      <div class="wrap">
+        <span>&copy; Yusi Fan</span>
+        <a href="../index-en.html#two">More research →</a>
+      </div>
+    </footer>
+  </body>
+</html>

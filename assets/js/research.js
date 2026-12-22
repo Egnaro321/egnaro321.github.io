@@ -1,4 +1,4 @@
-/* The two pages share one layout. All research content comes from site-config[.en].js. */
+/* The two pages share one layout. The portfolio combines the site configuration with standalone projects. */
 (function () {
   'use strict';
   const site = window.STRATA_SITE;
@@ -103,8 +103,9 @@
     }
     trigger = button;
     const session = ++playbackSession;
-    byId('video-title').textContent = work.shortName || work.title;
-    optional('video-paper', work.paper);
+    const name = work.shortName || work.paper || work.title;
+    byId('video-title').textContent = name;
+    optional('video-paper', work.paper !== name ? work.paper : '');
     optional('video-meta', work.meta);
     optional('video-description', work.description);
     message('');
@@ -174,7 +175,7 @@
   function mediaButton(work, className, play, label) {
     const button = element('button', className);
     button.type = 'button';
-    button.setAttribute('aria-label', label + ' · ' + (work.shortName || work.title));
+    button.setAttribute('aria-label', label + ' · ' + (work.shortName || work.paper || work.title));
     button.setAttribute('aria-controls', 'video-dialog');
     button.setAttribute('aria-haspopup', 'dialog');
     button.addEventListener('click', () => openMedia(work, button, play));
@@ -197,7 +198,24 @@
   const grid = byId('work-grid');
   const playLabel = tr('播放视频', 'Play video');
   const zoomLabel = tr('查看大图', 'View cover');
-  site.works.forEach((work, index) => {
+  // Standalone bilingual project with a dedicated page and a full-size cover.
+  const wam = {
+    paper: "How Should World Action Models Learn from Failure?",
+    title: tr("WAM 后训练 · 失败恢复 · 非对称学习", "WAM Post-Training · Failure Recovery · Asymmetric Learning"),
+    meta: tr("在研", "Research in progress"),
+    description: tr(
+      "世界模型可以从失败轨迹中学习预测动作后果，策略却需要避免重复错误动作。我们研究如何通过梯度投影与样本权重退火，让机器人学会在失误后恢复操作。",
+      "How can a world action model learn what went wrong without repeating the mistake? We study how gradient projection and sample weight annealing can help robots recover from failed attempts."
+    ),
+    cover: "images/IMG/wam-failure.webp",
+    project: tr("wam-failure/", "wam-failure/index-en.html")
+  };
+  const works = site.works.slice();
+  if (!works.some(work => work.paper === wam.paper)) {
+    const anchor = works.findIndex(work => work.shortName === 'Beyond Parallel Rollouts');
+    works.splice(anchor + 1, 0, wam);
+  }
+  works.forEach((work, index) => {
     const item = element('article', 'work-item');
     const name = work.shortName || work.paper || work.title;
     item.setAttribute('aria-label', name);
@@ -216,7 +234,16 @@
 
     const body = element('div', 'work-body');
     const heading = element('div', 'work-heading');
-    heading.append(element('h3', '', name));
+    const title = element('h3');
+    if (work.project) {
+      item.classList.add('has-project');
+      const link = element('a', '', name);
+      link.href = work.project;
+      title.append(link);
+    } else {
+      title.textContent = name;
+    }
+    heading.append(title);
     const action = mediaButton(work, 'work-action', play, play ? playLabel : zoomLabel);
     action.append(element('span', play ? 'play-icon' : 'zoom-icon'), play ? playLabel : zoomLabel);
     if (play && work.cover) {
@@ -228,7 +255,18 @@
       heading.append(action);
     }
     body.append(heading);
-    if (work.meta) body.append(citation(work.meta));
+    if (work.meta || work.project) {
+      const meta = work.meta ? citation(work.meta) : element('p', 'work-meta');
+      if (work.project) {
+        const link = element('a', 'project-link', tr('项目主页', 'Project page'));
+        link.href = work.project;
+        const arrow = element('span', '', ' →');
+        arrow.setAttribute('aria-hidden', 'true');
+        link.append(arrow);
+        meta.append(link);
+      }
+      body.append(meta);
+    }
     if (work.paper && work.paper !== name) {
       const title = work.paper.startsWith(name + ':') ? work.paper.slice(name.length + 1).trim() : work.paper;
       const line = element('p', 'paper-name', title);

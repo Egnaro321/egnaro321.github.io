@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>How Should World Action Models Learn from Failure?</title>
+    <meta name="description" content="研究世界动作模型如何利用失败轨迹学习动作后果，并通过非对称学习改进机器人的失败恢复策略。" />
+    <meta property="og:title" content="How Should World Action Models Learn from Failure?" />
+    <meta property="og:type" content="website" />
+    <meta property="og:description" content="研究世界动作模型如何利用失败轨迹学习动作后果，并通过非对称学习改进机器人的失败恢复策略。" />
+    <meta property="og:image" content="https://egnaro321.github.io/images/IMG/wam-failure.webp" />
+    <meta property="og:image:alt" content="左侧为共享参数上的梯度投影与正负样本权重退火，右侧为两种精灵 G2 抓取姿态的渲染示意。" />
+    <meta property="og:url" content="https://egnaro321.github.io/wam-failure/" />
+    <link rel="alternate" hreflang="zh-CN" href="index.html" />
+    <link rel="alternate" hreflang="en" href="index-en.html" />
+    <link rel="icon" type="image/svg+xml" href="../images/favicon.svg" />
+    <link rel="stylesheet" href="../assets/css/research.css?v=bc63cfe3a7" />
+    <link rel="stylesheet" href="project.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">跳转到正文</a>
+    <header id="header">
+      <div class="wrap masthead">
+        <a class="brand" href="../index.html" aria-label="范雨思">
+          <svg width="38" height="38" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 35h21m-17 0 2-5h10l2 5M10 30l7-10-5-9 5-3 7 12-8 10" />
+            <path d="M15 6h14l3 6H18" />
+            <path d="M31 12v4m-3 6-1-4 4-2 4 2-1 4" stroke="var(--teal)" stroke-width="2.5" />
+            <circle cx="14" cy="9" r="4.5" fill="white" />
+            <circle cx="21" cy="20" r="4" fill="white" />
+            <path d="M29 26h4" stroke="var(--teal)" />
+          </svg>
+          <span>Yusi Fan</span>
+        </a>
+        <a class="back" href="../index.html#two"><span aria-hidden="true">←</span> 研究成果</a>
+        <nav class="language-switch" aria-label="语言选择">
+          <a href="./index-en.html" lang="en" hreflang="en">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.3" ry="9.5"/><path d="M2.5 12h19"/></svg>
+            English
+          </a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <div class="wrap hero">
+        <div>
+          <p class="status">在研</p>
+          <h1 lang="en">How Should <br />World Action Models <span>Learn from Failure?</span></h1>
+          <ul class="work-tags" aria-label="研究标签">
+            <li>WAM 后训练</li>
+            <li>失败恢复</li>
+            <li>非对称学习</li>
+          </ul>
+          <p class="intro">夹爪过早闭合，把积木推偏了。世界动作模型（WAM）可以从这次失误中学习预测积木会移向哪里。怎样让策略也学会何时闭合夹爪，以及如何重新对准积木并抓取？</p>
+        </div>
+        <figure>
+          <a href="../images/IMG/wam-failure.webp" target="_blank" rel="noopener">
+            <img src="../images/IMG/wam-failure.webp" alt="左侧为共享参数上的梯度投影与正负样本权重退火，右侧为两种精灵 G2 抓取姿态的渲染示意。" width="1600" height="900" />
+          </a>
+          <figcaption>
+            <span>方法示意图 · 精灵 G2 操作渲染</span>
+            <a class="figure-link" href="../images/IMG/wam-failure.webp" target="_blank" rel="noopener">查看原图 ↗</a>
+          </figcaption>
+        </figure>
+      </div>
+      <section class="method" aria-labelledby="method-title">
+        <div class="wrap">
+          <h2 id="method-title">如何利用失败轨迹进行后训练</h2>
+          <ol class="steps">
+            <li>
+              <h3><span aria-hidden="true">01</span>非对称学习</h3>
+              <p>世界模型根据失败轨迹中的观测学习预测动作后果。策略在相同情境下降低重复错误动作的概率，并从成功的纠错片段中学习如何恢复。</p>
+            </li>
+            <li>
+              <h3><span aria-hidden="true">02</span>共享梯度投影</h3>
+              <p>视频预测与动作学习共用部分参数。当两个目标的梯度发生冲突时，保留动作梯度，削弱视频梯度中与它相反的分量。</p>
+            </li>
+            <li>
+              <h3><span aria-hidden="true">03</span>样本权重退火</h3>
+              <p>在策略训练中，逐轮提高正样本的权重、降低负样本的权重。世界模型继续利用失败片段学习少见的状态变化。</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+    </main>
+    <footer id="footer">
+      <div class="wrap">
+        <span>&copy; Yusi Fan</span>
+        <a href="../index.html#two">更多研究项目 →</a>
+      </div>
+    </footer>
+  </body>
+</html>
