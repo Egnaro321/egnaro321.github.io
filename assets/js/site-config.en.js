@@ -90,11 +90,11 @@ window.STRATA_SITE = {
       "video": "videos/PACR.mp4"
     },
     {
-      "shortName": "HandoffWM",
-      "title": "Skill Handoffs · Predictive Action Refinement · Long-Horizon Precision Manipulation",
-      "paper": "Predictive Action Refinement for Skill Handoffs in Long-Horizon Precision Manipulation",
+      "shortName": "HandoffAgent",
+      "title": "Skill Handoffs · Self-Evolving Agent · Dual-Value Decision-Making",
+      "paper": "HandoffAgent: Value-Guided Physical Interaction for Long-Horizon Precision Manipulation",
       "meta": "IEEE/ASME Transactions on Mechatronics (T-MECH) · Under Review",
-      "description": "Builds contact-grounded world models to predict skill outcomes and assess transition feasibility, supporting skill-chain planning and continuous execution in long-horizon precision manipulation.",
+      "description": "HandoffAgent uses virtual work to guide physical interaction in long-horizon precision manipulation. This self-evolving agent compares the value of further interaction with that of an immediate handoff to generate transition actions and decide when to switch skills.",
       "cover": "images/IMG/HandoffWM.png",
       "video": ""
     },
